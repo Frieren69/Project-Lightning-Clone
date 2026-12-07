@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "title": "Counter-Strike 2",
+      "category": "Denuvo",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
+      "url": "",
+      "notes": "Replace with your authorized archive URL or notes."
+    },
+    {
+      "title": "Sample EA Entry",
+      "category": "EA",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg",
+      "url": "",
+      "notes": "Replace with your authorized archive URL or notes."
+    }
+  ]
+}

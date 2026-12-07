@@ -1,0 +1,49 @@
+{
+  "name": "test-app-1",
+  "version": "5.1.0",
+  "description": "Test App 1",
+  "type": "commonjs",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "test:smoke": "node scripts/smoke-test.js",
+    "sync:bypass": "node scripts/sync-bypass-supabase.js",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.bishal.testapp1",
+    "productName": "Test App 1",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "author": "ByDraXx",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^40.1.0",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1"
+  }
+}
